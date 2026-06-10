@@ -1,4 +1,4 @@
-# Advanced Colour Passing
+# Efficient Realisation of Advanced Colour Passing
 
 This repository contains the source code of the advanced colour passing
 algorithm, where its subroutines to detect commutative and exchangeable
